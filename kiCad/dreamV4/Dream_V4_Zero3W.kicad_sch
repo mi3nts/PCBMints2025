@@ -8573,9 +8573,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "dk_Rectangular-Connectors-Headers-Male-Pins:640456-3"
+		(symbol "Connector_Generic:Conn_02x06_Odd_Even"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -8583,18 +8584,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at -2.54 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "640456-3"
-				(at 2.54 -3.81 0)
+				(at 1.27 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -8603,31 +8593,17 @@
 					)
 				)
 			)
-			(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm"
-				(at 5.08 5.08 0)
+			(property "Value" "Conn_02x06_Odd_Even"
+				(at 1.27 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.524 1.524)
+						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=640456&DocType=Customer+Drawing&DocLang=English"
-				(at 5.08 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "CONN HEADER VERT 3POS 2.54MM"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8638,115 +8614,7 @@
 					)
 				)
 			)
-			(property "Digi-Key_PN" "A19470-ND"
-				(at 5.08 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "MPN" "640456-3"
-				(at 5.08 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Category" "Connectors, Interconnects"
-				(at 5.08 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Family" "Rectangular Connectors - Headers, Male Pins"
-				(at 5.08 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "DK_Datasheet_Link" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=640456&DocType=Customer+Drawing&DocLang=English"
-				(at 5.08 20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "DK_Detail_Page" "/product-detail/en/te-connectivity-amp-connectors/640456-3/A19470-ND/259010"
-				(at 5.08 22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Description_1" "CONN HEADER VERT 3POS 2.54MM"
-				(at 5.08 25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Manufacturer" "TE Connectivity AMP Connectors"
-				(at 5.08 27.94 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "Status" "Active"
-				(at 5.08 30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-					(justify left)
-				)
-			)
-			(property "ki_keywords" "A19470-ND MTA-100"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8757,55 +8625,187 @@
 					)
 				)
 			)
-			(symbol "640456-3_1_1"
+			(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x06_Odd_Even_1_1"
 				(rectangle
-					(start -1.27 0)
-					(end 6.35 -2.54)
+					(start -1.27 6.35)
+					(end 3.81 -8.89)
 					(stroke
-						(width 0)
-						(type solid)
+						(width 0.254)
+						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
 				(rectangle
-					(start -0.254 -1.143)
-					(end 0.254 -1.651)
+					(start -1.27 5.207)
+					(end 0 4.953)
 					(stroke
-						(width 0)
-						(type solid)
+						(width 0.1524)
+						(type default)
 					)
 					(fill
-						(type outline)
+						(type none)
 					)
 				)
 				(rectangle
-					(start 2.286 -1.143)
-					(end 2.794 -1.651)
+					(start -1.27 2.667)
+					(end 0 2.413)
 					(stroke
-						(width 0)
-						(type solid)
+						(width 0.1524)
+						(type default)
 					)
 					(fill
-						(type outline)
+						(type none)
 					)
 				)
 				(rectangle
-					(start 4.826 -1.143)
-					(end 5.334 -1.651)
+					(start -1.27 0.127)
+					(end 0 -0.127)
 					(stroke
-						(width 0)
-						(type solid)
+						(width 0.1524)
+						(type default)
 					)
 					(fill
-						(type outline)
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -7.493)
+					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "~"
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8821,9 +8821,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 2.54 270)
-					(length 2.54)
-					(name "~"
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8839,9 +8839,9 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 270)
-					(length 2.54)
-					(name "~"
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8849,6 +8849,168 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9829,7 +9991,7 @@
 	)
 	(text "J10  |  ANALOG IN"
 		(exclude_from_sim no)
-		(at 318.77 122.174 0)
+		(at 318.77 164.084 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11761,16 +11923,6 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 110.49) (xy 325.12 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "402ecbf6-0e95-4dab-8354-91d230ebd962")
-	)
-	(wire
-		(pts
 			(xy 308.61 26.67) (xy 308.61 29.21)
 		)
 		(stroke
@@ -11808,16 +11960,6 @@
 			(type default)
 		)
 		(uuid "4136e4c9-0bce-4ab7-b19f-a5974085d1b6")
-	)
-	(wire
-		(pts
-			(xy 327.66 109.22) (xy 327.66 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4189ee29-c282-4462-914c-e326d660ad88")
 	)
 	(wire
 		(pts
@@ -12631,7 +12773,7 @@
 	)
 	(polyline
 		(pts
-			(xy 317.5 92.71) (xy 317.5 123.19)
+			(xy 317.5 92.71) (xy 317.5 165.1)
 		)
 		(stroke
 			(width 0)
@@ -13001,7 +13143,7 @@
 	)
 	(polyline
 		(pts
-			(xy 317.5 123.19) (xy 337.82 123.19)
+			(xy 317.5 165.1) (xy 337.82 165.1)
 		)
 		(stroke
 			(width 0)
@@ -14021,16 +14163,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 107.95) (xy 330.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd3b8cf6-904f-4e43-8848-84072829c38c")
-	)
-	(wire
-		(pts
 			(xy 31.75 49.53) (xy 31.75 54.61)
 		)
 		(stroke
@@ -14559,27 +14691,6 @@
 		)
 		(uuid "1ccf4982-b5d0-46af-93ad-a1cd992d0212")
 	)
-	(label "ADS_ANALOG_1"
-		(at 325.12 110.49 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left bottom)
-		)
-		(uuid "1e3d2f11-e214-4243-a9a7-d285fc158fe4")
-	)
-	(label "ADS_ANALOG_2"
-		(at 330.2 107.95 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "28a432a5-a75c-4f3f-810c-80a4f450faea")
-	)
 	(label "PE13{slash}SW_SCL"
 		(at 16.51 176.53 0)
 		(effects
@@ -14950,16 +15061,6 @@
 		)
 		(uuid "abd08a47-b866-4079-8db6-2191c4b0edc1")
 	)
-	(label "ADS_ANALOG_3"
-		(at 327.66 109.22 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aeb07cad-80f7-4658-b352-6639a636ba6d")
-	)
 	(label "PL3{slash}UART7_RX"
 		(at 85.09 158.75 180)
 		(effects
@@ -15297,7 +15398,7 @@
 			(uuid "fd2c46a1-7aae-42a9-93da-4ab8c0ebf781")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR01")
 					(unit 1)
@@ -15372,7 +15473,7 @@
 			(uuid "fdfe2621-3322-4e6b-8d8a-a69772548e87")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR04")
 					(unit 1)
@@ -15447,7 +15548,7 @@
 			(uuid "c4a8cca2-2b39-45ae-a676-abbcbbb9291c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR02")
 					(unit 1)
@@ -15522,7 +15623,7 @@
 			(uuid "6d128834-dfd6-4792-956f-f932023802bf")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR03")
 					(unit 1)
@@ -15572,7 +15673,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6129/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf"
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1979_Adafruit_Industries.pdf"
 			(at -72.39 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -15583,7 +15684,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Stacking Header for Pi A+/B+/Pi 2/Pi 3 - 2x20 Extra Tall Header | Adafruit Industries 1979"
 			(at 50.8 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -15594,7 +15695,62 @@
 				)
 			)
 		)
-		(property "Vendor" "https://www.digikey.com/en/products/detail/samtec-inc/SSW-120-02-G-D/1112335"
+		(property "Vendor" "https://www.adafruit.com/product/1979"
+			(at 50.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Adafruit Industries"
+			(at 50.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1979"
+			(at 50.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_Part_Number" "1528-1783-ND"
+			(at 50.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER_PART_NUMBER" "485-1979"
+			(at 50.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HEIGHT" "23mm"
 			(at 50.8 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -15726,7 +15882,7 @@
 			(uuid "782d2c1f-9599-409d-a3cc-c1b6fda247d8")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J1")
 					(unit 1)
@@ -15801,7 +15957,7 @@
 			(uuid "a37e3eb1-6aaf-486c-8735-1c9dc34c1667")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR034")
 					(unit 1)
@@ -15876,7 +16032,7 @@
 			(uuid "7d5fe261-f4e9-4477-bb9f-715af16661cd")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR047")
 					(unit 1)
@@ -15998,7 +16154,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b238d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R14")
 					(unit 2)
@@ -16073,7 +16229,7 @@
 			(uuid "c5289d92-cfbd-4697-895f-e736d4bfc9b9")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR097")
 					(unit 1)
@@ -16161,7 +16317,7 @@
 			(uuid "ba9eece4-3ef3-438e-a7ec-37a2888b56e5")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR016")
 					(unit 1)
@@ -16236,7 +16392,7 @@
 			(uuid "0fd65f0b-7647-4f50-aee5-c1742e80ce2e")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR026")
 					(unit 1)
@@ -16311,7 +16467,7 @@
 			(uuid "bb37bfcc-0d4a-4547-8a92-7a10054c8898")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR040")
 					(unit 1)
@@ -16425,7 +16581,7 @@
 			(uuid "aaa0c293-0049-4280-82e8-08f4cc302918")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R22")
 					(unit 1)
@@ -16547,7 +16703,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b2389")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R15")
 					(unit 1)
@@ -16622,7 +16778,7 @@
 			(uuid "6fbf2bcc-6e8e-46a8-b4b2-1f65632d79cf")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR082")
 					(unit 1)
@@ -16737,7 +16893,7 @@
 			(uuid "638bc4c1-e0bd-44eb-8c8c-4fe88b11569d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J6")
 					(unit 1)
@@ -16825,7 +16981,7 @@
 			(uuid "b9b8aca8-b3f5-4252-a718-a2089041e3ed")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR071")
 					(unit 1)
@@ -16950,7 +17106,7 @@
 			(uuid "5004cb99-545b-4456-b728-c2cbec78347f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C8")
 					(unit 1)
@@ -17025,7 +17181,7 @@
 			(uuid "8e2c2828-9886-4173-8003-eeaeac332c28")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR078")
 					(unit 1)
@@ -17147,7 +17303,7 @@
 			(uuid "a8b7aa2f-6594-4018-af65-ac3a2482243e")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R5")
 					(unit 2)
@@ -17295,7 +17451,7 @@
 			(uuid "3b1ba148-fd09-4c3a-b782-45cd22997a23")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q2")
 					(unit 2)
@@ -17370,7 +17526,7 @@
 			(uuid "ba3ac732-ab71-4e4b-b8c7-5967f9cb5e4c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR062")
 					(unit 1)
@@ -17445,7 +17601,7 @@
 			(uuid "55711c18-ec5d-4ea3-8889-f81bca8bd348")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR07")
 					(unit 1)
@@ -17567,7 +17723,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b238a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R1")
 					(unit 1)
@@ -17642,7 +17798,7 @@
 			(uuid "e7e41120-f9f2-48c9-987d-638b9e4c06b6")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR083")
 					(unit 1)
@@ -17717,7 +17873,7 @@
 			(uuid "61328f8a-5fc7-44f2-9b3f-69b4d2184e7c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR057")
 					(unit 1)
@@ -17792,7 +17948,7 @@
 			(uuid "9adff9d6-c4ee-43cf-95ff-5112af2a52fe")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR014")
 					(unit 1)
@@ -17867,7 +18023,7 @@
 			(uuid "f0988caa-bef3-4877-b47c-205de4095748")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR030")
 					(unit 1)
@@ -18015,7 +18171,7 @@
 			(uuid "84e2b1e0-a9d7-4d7e-ac6e-8b32450be26a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q1")
 					(unit 1)
@@ -18093,7 +18249,7 @@
 			(uuid "049ae173-49f2-4042-bdd5-e67626b8e849")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR021")
 					(unit 1)
@@ -18203,7 +18359,7 @@
 			(uuid "b043fc49-0a87-4b25-8489-fe45134982f2")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "U2")
 					(unit 1)
@@ -18278,7 +18434,7 @@
 			(uuid "2f8dfdf8-3c42-40d9-8b3e-385a071d7552")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR055")
 					(unit 1)
@@ -18403,7 +18559,7 @@
 			(uuid "bb49884b-3eda-4a48-a06f-2d294f01055f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C5")
 					(unit 1)
@@ -18478,7 +18634,7 @@
 			(uuid "14e11590-e91d-4f7b-93fa-e44d92ad6432")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR060")
 					(unit 1)
@@ -18599,7 +18755,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b238b")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R1")
 					(unit 3)
@@ -18713,7 +18869,7 @@
 			(uuid "ade30823-23fa-4ce1-9c52-d8fd99950fdb")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R19")
 					(unit 1)
@@ -18861,7 +19017,7 @@
 			(uuid "84e2b1e0-a9d7-4d7e-ac6e-8b32450be26b")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q2")
 					(unit 1)
@@ -18936,7 +19092,7 @@
 			(uuid "232d39a4-843d-4471-bc6a-d55f651a47ba")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR068")
 					(unit 1)
@@ -19051,7 +19207,7 @@
 			(uuid "d9ba9bd8-7142-4325-943c-4f7c7067199f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R10")
 					(unit 1)
@@ -19139,7 +19295,7 @@
 			(uuid "9bb7404d-7410-4f87-abd0-2deae580940d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR067")
 					(unit 1)
@@ -19303,7 +19459,7 @@
 			(uuid "659bcdde-07b8-4f3d-882a-fcfbcaffcac5")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C7")
 					(unit 1)
@@ -19378,7 +19534,7 @@
 			(uuid "8f765533-0957-401d-97be-4c06bd1ac95d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR056")
 					(unit 1)
@@ -19484,7 +19640,7 @@
 			(uuid "77348f5a-2311-423b-8683-d66431c45382")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "U3")
 					(unit 1)
@@ -19659,7 +19815,7 @@
 			(uuid "c9a98c94-bb53-468e-8cd7-1ada6544892b")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J5")
 					(unit 1)
@@ -19734,7 +19890,7 @@
 			(uuid "15f2f1ff-6ebb-4e1e-981b-2d1663ab378c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR09")
 					(unit 1)
@@ -19809,7 +19965,7 @@
 			(uuid "887d3d34-18ca-4064-99bb-b1542bef7cc7")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR065")
 					(unit 1)
@@ -19884,7 +20040,7 @@
 			(uuid "1f7c57dd-1517-498f-a286-dfd1323507ba")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR033")
 					(unit 1)
@@ -19959,7 +20115,7 @@
 			(uuid "4d1b4c87-da8b-484d-9b22-44c5ab0221b7")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR029")
 					(unit 1)
@@ -20041,7 +20197,7 @@
 			(uuid "908a6de0-f14d-466d-bf32-24e98d35a6c0")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "JP1")
 					(unit 1)
@@ -20116,7 +20272,7 @@
 			(uuid "1066a31e-73ee-434d-b7a4-dae3ad5c2057")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR039")
 					(unit 1)
@@ -20204,7 +20360,7 @@
 			(uuid "0318340e-ebd8-47bd-ba3f-8ae06dcc40fb")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR010")
 					(unit 1)
@@ -20279,7 +20435,7 @@
 			(uuid "4889a991-8b76-4954-8b22-0fb0e23cfd3a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR08")
 					(unit 1)
@@ -20476,7 +20632,7 @@
 			(uuid "baf0fadd-86ec-4cae-97fa-5e0129d4dcc7")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J3")
 					(unit 1)
@@ -20551,7 +20707,7 @@
 			(uuid "12cc45e1-0acd-413a-be76-d53acd5486b3")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR045")
 					(unit 1)
@@ -20661,7 +20817,7 @@
 			(uuid "322a88c2-f8ae-4e8b-aa6c-fb8d08e5ed44")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "U5")
 					(unit 1)
@@ -20736,7 +20892,7 @@
 			(uuid "9382427d-766b-4211-8b9b-8f49243cd34f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR024")
 					(unit 1)
@@ -20811,7 +20967,7 @@
 			(uuid "4a54b7ab-693d-4ff8-89ee-4351f1ffff1c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR048")
 					(unit 1)
@@ -20886,7 +21042,7 @@
 			(uuid "efa0ca66-27fc-4b6a-9331-23b2dc0a9e65")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR094")
 					(unit 1)
@@ -20974,7 +21130,7 @@
 			(uuid "d4d0aa37-3695-4bb6-9261-ff3aa394a43d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR075")
 					(unit 1)
@@ -21081,7 +21237,7 @@
 			(uuid "11302b55-373c-40a7-b073-56656a666bd2")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "D1")
 					(unit 1)
@@ -21156,7 +21312,7 @@
 			(uuid "000f878c-8785-4bf1-8bed-aeab299994cc")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR035")
 					(unit 1)
@@ -21281,7 +21437,7 @@
 			(uuid "d5f9b410-f357-4c75-bdd6-9e4406161f00")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C2")
 					(unit 1)
@@ -21403,7 +21559,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b238c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R1")
 					(unit 4)
@@ -21491,7 +21647,7 @@
 			(uuid "210a1ceb-e0bb-4b6e-8d67-089e2b84c955")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR012")
 					(unit 1)
@@ -21566,7 +21722,7 @@
 			(uuid "4dada668-8a98-4d63-9f97-29460cabfc2a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR088")
 					(unit 1)
@@ -21714,7 +21870,7 @@
 			(uuid "84e2b1e0-a9d7-4d7e-ac6e-8b32450be26c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q4")
 					(unit 1)
@@ -21789,7 +21945,7 @@
 			(uuid "1c08ac91-aa2d-40ff-b782-e9f3cbb282ca")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR036")
 					(unit 1)
@@ -21864,7 +22020,7 @@
 			(uuid "f72c77f8-0f5f-41e4-bb73-c6a8f934a019")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR093")
 					(unit 1)
@@ -21989,7 +22145,7 @@
 			(uuid "a5f787ec-3020-497c-bbaa-c9c6663df748")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C1")
 					(unit 1)
@@ -22064,7 +22220,7 @@
 			(uuid "c9033bd2-cf98-441e-a38d-d2e163bb610a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR043")
 					(unit 1)
@@ -22154,7 +22310,7 @@
 			(uuid "d548866c-ebaa-40c4-bf7c-8ec7a9da0553")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R3")
 					(unit 1)
@@ -22257,7 +22413,7 @@
 			(uuid "7bacd328-9983-4eed-83de-bcb059ce8b84")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R7")
 					(unit 1)
@@ -22332,7 +22488,7 @@
 			(uuid "2fa6b501-9e21-49d5-91cb-acafcefeeae4")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR038")
 					(unit 1)
@@ -22447,7 +22603,7 @@
 			(uuid "27683132-39f1-4fdc-91e6-010392660dd1")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J8")
 					(unit 1)
@@ -22572,7 +22728,7 @@
 			(uuid "f9802ab9-e853-488d-ad7d-16887625f43c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C6")
 					(unit 1)
@@ -22743,7 +22899,7 @@
 			(uuid "f3d93302-d79c-4db2-aa4f-c02b41bde24a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J7")
 					(unit 1)
@@ -22822,7 +22978,7 @@
 			(uuid "ea559062-2c16-401c-9363-67d652def33f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR050")
 					(unit 1)
@@ -22970,7 +23126,7 @@
 			(uuid "3ddd2419-0097-4b8a-bb5f-cb91290147b5")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q4")
 					(unit 2)
@@ -23045,7 +23201,7 @@
 			(uuid "0c7fcaf2-92fd-4db0-9007-0c3d115f71e9")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR027")
 					(unit 1)
@@ -23120,7 +23276,7 @@
 			(uuid "4e71cca8-e303-4ab5-88ca-5cc27e761f58")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR079")
 					(unit 1)
@@ -23197,7 +23353,7 @@
 			(uuid "be214082-ea0b-47c7-875c-c1b54d4f6591")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR077")
 					(unit 1)
@@ -23318,7 +23474,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b238e")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R13")
 					(unit 3)
@@ -23393,7 +23549,7 @@
 			(uuid "7869cd38-a86c-4014-8b5e-03b93040f86e")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR053")
 					(unit 1)
@@ -23590,7 +23746,7 @@
 			(uuid "d7b08e8f-d14e-4f8e-be24-c2c0851b6751")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J13")
 					(unit 1)
@@ -23665,7 +23821,7 @@
 			(uuid "dc1d719d-4200-4b48-9715-cfb7e9c980aa")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR06")
 					(unit 1)
@@ -23740,7 +23896,7 @@
 			(uuid "0ce880a1-d511-4bec-a740-8148c744f4ff")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR072")
 					(unit 1)
@@ -23832,7 +23988,7 @@
 			(uuid "8331569d-d385-4384-8fa6-4efde70919c4")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R2")
 					(unit 1)
@@ -23954,7 +24110,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b238f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R1")
 					(unit 2)
@@ -24029,7 +24185,7 @@
 			(uuid "cfc6be76-0b48-408e-a9a6-6de7ad9cfaa1")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR095")
 					(unit 1)
@@ -24104,7 +24260,7 @@
 			(uuid "5f2600ad-b00c-4244-b82a-a130442430ad")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR013")
 					(unit 1)
@@ -24179,7 +24335,7 @@
 			(uuid "33b39d77-4bac-4bc3-8a84-144e4a9dffbb")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR032")
 					(unit 1)
@@ -24267,7 +24423,7 @@
 			(uuid "f359bfdc-85c9-41e9-8fe5-3b344f3d4579")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR073")
 					(unit 1)
@@ -24356,7 +24512,7 @@
 			(uuid "da39cbe5-38ff-45af-9d34-f36a90ec4699")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR017")
 					(unit 1)
@@ -24431,7 +24587,7 @@
 			(uuid "dd2d74c2-1ddd-4ec2-8d71-b3c69417f8f6")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR070")
 					(unit 1)
@@ -24552,7 +24708,7 @@
 			(uuid "debcc54c-69ad-4fb1-ad2d-9e242c17f418")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R5")
 					(unit 3)
@@ -24627,7 +24783,7 @@
 			(uuid "d215e986-a212-406a-b301-7b151cf49c9c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR028")
 					(unit 1)
@@ -24824,7 +24980,7 @@
 			(uuid "2d2aa785-ed95-4396-911f-85d1f6e7fc56")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J12")
 					(unit 1)
@@ -24917,7 +25073,7 @@
 			(uuid "319f3382-0f2b-4aa8-a824-04676ba7f63a")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R17")
 					(unit 1)
@@ -24992,7 +25148,7 @@
 			(uuid "080e4816-34ab-4229-a5a9-b6088cdd92ce")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR05")
 					(unit 1)
@@ -25067,7 +25223,7 @@
 			(uuid "9013e482-dbc4-47d3-8718-43200ca2096d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR041")
 					(unit 1)
@@ -25155,7 +25311,7 @@
 			(uuid "86b87081-2f72-4526-a28c-881fb291d24f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR015")
 					(unit 1)
@@ -25230,7 +25386,7 @@
 			(uuid "aceb1af1-79fe-4fea-acdb-84e0cc5c07d3")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR025")
 					(unit 1)
@@ -25367,7 +25523,7 @@
 			(uuid "a117695c-1259-490d-9a17-0a61e35b7995")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q3")
 					(unit 2)
@@ -25489,7 +25645,7 @@
 			(uuid "a8b7aa2f-6594-4018-af65-ac3a24822440")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R5")
 					(unit 1)
@@ -25564,7 +25720,7 @@
 			(uuid "56a9d326-afaf-4654-bff3-19247823e1e8")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR058")
 					(unit 1)
@@ -25653,7 +25809,7 @@
 			(uuid "ea9c607f-87f6-4025-a0e7-eed85a9c5143")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR086")
 					(unit 1)
@@ -25728,7 +25884,7 @@
 			(uuid "146274a0-5bf6-4e28-be9c-19ca8bc0e495")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR059")
 					(unit 1)
@@ -25833,7 +25989,7 @@
 			(uuid "c036eff2-5ad8-46f1-9f4a-d341db6a0a74")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R6")
 					(unit 1)
@@ -25908,7 +26064,7 @@
 			(uuid "c1e610e2-d82d-40bf-a5cc-946a53e9450b")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR064")
 					(unit 1)
@@ -26022,7 +26178,7 @@
 			(uuid "2e6800be-f8ab-4242-ae6d-f6a0823f57a5")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R21")
 					(unit 1)
@@ -26170,7 +26326,7 @@
 			(uuid "84e2b1e0-a9d7-4d7e-ac6e-8b32450be26d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "Q1")
 					(unit 2)
@@ -26440,7 +26596,7 @@
 			(uuid "7536ba60-7162-4823-bf2f-2bc0194a8451")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J11")
 					(unit 1)
@@ -26529,7 +26685,7 @@
 			(uuid "042d1721-eb93-483b-bbc4-84c36373e1aa")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR074")
 					(unit 1)
@@ -26617,7 +26773,7 @@
 			(uuid "42a55ba1-6f96-4aa7-a125-44288ef3b8b3")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR090")
 					(unit 1)
@@ -26699,7 +26855,7 @@
 			(uuid "80e36f81-653c-45b6-ab31-7202a978f80e")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "JP2")
 					(unit 1)
@@ -26774,7 +26930,7 @@
 			(uuid "eca7e915-7ced-4653-be46-10b379682494")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR037")
 					(unit 1)
@@ -26856,7 +27012,7 @@
 			(uuid "9081e686-050a-4fe2-9b27-b53b14de11e8")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "JP4")
 					(unit 1)
@@ -26944,7 +27100,7 @@
 			(uuid "3c219066-f40f-4b92-9186-c8b863ce79fd")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR069")
 					(unit 1)
@@ -27065,7 +27221,7 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b2391")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R13")
 					(unit 1)
@@ -27153,7 +27309,7 @@
 			(uuid "d2c36c15-b5c3-4dd3-8a31-1f7721255cfe")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR011")
 					(unit 1)
@@ -27242,7 +27398,7 @@
 			(uuid "225231dc-0be0-4d13-89fd-6d06597959ed")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR049")
 					(unit 1)
@@ -27356,7 +27512,7 @@
 			(uuid "7673e936-0ce9-482e-81f0-c967b536b545")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R20")
 					(unit 1)
@@ -27431,7 +27587,7 @@
 			(uuid "d9041754-e238-4058-b80f-7f3bf746bde3")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR080")
 					(unit 1)
@@ -27440,8 +27596,8 @@
 		)
 	)
 	(symbol
-		(lib_id "dk_Rectangular-Connectors-Headers-Male-Pins:640456-3")
-		(at 325.12 114.3 0)
+		(lib_id "Connector_Generic:Conn_02x06_Odd_Even")
+		(at 326.39 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27451,53 +27607,27 @@
 		(dnp no)
 		(uuid "d1ab9292-b3c2-4f94-81d4-3c1fc6fb7f66")
 		(property "Reference" "J10"
-			(at 320.548 118.364 0)
+			(at 328 156.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "640456-3"
-			(at 325.628 118.364 0)
+		(property "Value" "ANALOG_PWR_2x6"
+			(at 328 159 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm"
-			(at 330.2 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=640456&DocType=Customer+Drawing&DocLang=English"
-			(at 330.2 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "CONN HEADER VERT 3POS 2.54MM"
-			(at 325.12 114.3 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical"
+			(at 326.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27507,125 +27637,88 @@
 				)
 			)
 		)
-		(property "Digi-Key_PN" "A19470-ND"
-			(at 330.2 104.14 0)
+		(property "Datasheet" ""
+			(at 326.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "MPN" "640456-3"
-			(at 330.2 101.6 0)
+		(property "Description" "Male pin header, 2x6, 2.54mm pitch, vertical, through-hole, fitted on back of board"
+			(at 326.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Category" "Connectors, Interconnects"
-			(at 330.2 99.06 0)
+		(property "MANUFACTURER" "Samtec"
+			(at 326.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Family" "Rectangular Connectors - Headers, Male Pins"
-			(at 330.2 96.52 0)
+		(property "MPN" "TSW-106-07-G-D"
+			(at 326.39 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
-				(justify left)
-			)
-		)
-		(property "DK_Datasheet_Link" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=640456&DocType=Customer+Drawing&DocLang=English"
-			(at 330.2 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "DK_Detail_Page" "/product-detail/en/te-connectivity-amp-connectors/640456-3/A19470-ND/259010"
-			(at 330.2 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Description_1" "CONN HEADER VERT 3POS 2.54MM"
-			(at 330.2 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "TE Connectivity AMP Connectors"
-			(at 330.2 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Status" "Active"
-			(at 330.2 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
 			)
 		)
 		(pin "1"
-			(uuid "3f6bab24-59f7-44e4-aff6-3bc99df74b61")
+			(uuid "1b728f6a-4c05-4297-9536-25a432df9deb")
 		)
 		(pin "2"
-			(uuid "af569044-81e9-4dca-8f41-c82ed477ec63")
+			(uuid "4f0c0575-1f26-45bc-9fc9-38fef4098d5f")
 		)
 		(pin "3"
-			(uuid "f2110c7f-5f14-47c9-9385-ddaf2c4a9271")
+			(uuid "fccdc952-78bd-466e-ad8d-0591095e388b")
+		)
+		(pin "4"
+			(uuid "06d7476e-e9f2-430c-939b-d580f715815a")
+		)
+		(pin "5"
+			(uuid "a99d547b-b386-4cc0-8ad7-21f777595457")
+		)
+		(pin "6"
+			(uuid "28a9203f-413a-40f7-b960-516ce498025a")
+		)
+		(pin "7"
+			(uuid "053bf5ce-5753-4f14-a18a-85397e1408a2")
+		)
+		(pin "8"
+			(uuid "c79f0d6a-ab02-4a48-9977-b05ef209842c")
+		)
+		(pin "9"
+			(uuid "dd292a82-0a00-4330-bc53-01a4cd3bce91")
+		)
+		(pin "10"
+			(uuid "910bae4c-6014-4b06-a610-25490ef61b85")
+		)
+		(pin "11"
+			(uuid "c5e624ca-8ff3-49f1-a00b-aec55ec097bd")
+		)
+		(pin "12"
+			(uuid "01de4ad6-335d-4eda-9621-f2e9f82bdd2b")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J10")
 					(unit 1)
@@ -27853,7 +27946,7 @@
 			(uuid "4b192670-1f84-4358-a015-6245da3838d1")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "S2")
 					(unit 1)
@@ -27941,7 +28034,7 @@
 			(uuid "a6f5a3c1-7ee1-49b4-b599-f7fdf133b2bb")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR019")
 					(unit 1)
@@ -28062,7 +28155,7 @@
 			(uuid "8be39819-e4be-408c-a6d5-63a792c800da")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R5")
 					(unit 4)
@@ -28183,7 +28276,7 @@
 			(uuid "8be39819-e4be-408c-a6d5-63a792c800db")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R11")
 					(unit 4)
@@ -28380,7 +28473,7 @@
 			(uuid "6d931746-a671-4ac1-b8a9-4fe2bc0bd815")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J14")
 					(unit 1)
@@ -28468,7 +28561,7 @@
 			(uuid "ac230def-da32-4974-8af2-de9ba3b660b6")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR076")
 					(unit 1)
@@ -28593,7 +28686,7 @@
 			(uuid "d308d5db-e321-48c8-80da-38df8e23caa6")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C3")
 					(unit 1)
@@ -28668,7 +28761,7 @@
 			(uuid "6c7386f7-7eb5-404f-a1b2-bd5dc238ed4d")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR061")
 					(unit 1)
@@ -28757,7 +28850,7 @@
 			(uuid "2350b0e1-9658-43b0-908b-85f23ac94309")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR018")
 					(unit 1)
@@ -28872,7 +28965,7 @@
 			(uuid "8477619c-d267-45e9-a1f0-381228f246c2")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R9")
 					(unit 1)
@@ -29007,7 +29100,7 @@
 			(uuid "e41dabb4-6c51-4d20-8796-20261f9ff8d8")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "IC1")
 					(unit 1)
@@ -29111,7 +29204,7 @@
 			(uuid "09165f64-d864-4136-98cb-b7d52cd856ba")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R8")
 					(unit 1)
@@ -29186,7 +29279,7 @@
 			(uuid "e60df7e5-5b98-405c-8b78-a515663a3e95")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR054")
 					(unit 1)
@@ -29261,7 +29354,7 @@
 			(uuid "11ae1729-a8b7-4f95-a697-9645028cd6f3")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR031")
 					(unit 1)
@@ -29376,7 +29469,7 @@
 			(uuid "336f0dd1-4fc3-4f07-9416-a717855cd13c")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "J4")
 					(unit 1)
@@ -29476,7 +29569,7 @@
 			(uuid "67fd678e-27fd-45ac-9920-94ab2a022577")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "U1")
 					(unit 1)
@@ -29551,7 +29644,7 @@
 			(uuid "a3aaf055-1797-4f0c-92ea-abc489083350")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR098")
 					(unit 1)
@@ -29676,7 +29769,7 @@
 			(uuid "e452a297-347a-42af-8257-002aa941f207")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "C4")
 					(unit 1)
@@ -29751,7 +29844,7 @@
 			(uuid "f0125533-c958-463a-9132-473e5b28ab65")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR063")
 					(unit 1)
@@ -29872,7 +29965,7 @@
 			(uuid "debcc54c-69ad-4fb1-ad2d-9e242c17f419")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R11")
 					(unit 3)
@@ -29960,7 +30053,7 @@
 			(uuid "1609c803-12e6-4c87-9487-d03121cd6b7f")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR092")
 					(unit 1)
@@ -30049,7 +30142,7 @@
 			(uuid "be1eb3b5-6e43-4cfe-a6b4-6eb91239b0ec")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR084")
 					(unit 1)
@@ -30171,7 +30264,7 @@
 			(uuid "96b1dcbe-a443-4036-9d13-95a9bda218c7")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R13")
 					(unit 4)
@@ -30246,7 +30339,7 @@
 			(uuid "bc07a781-6476-45dc-a00a-24b2393c49f9")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR042")
 					(unit 1)
@@ -30321,7 +30414,7 @@
 			(uuid "a769b5eb-dc0a-45de-a586-d01a6aae51ea")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR066")
 					(unit 1)
@@ -30396,7 +30489,7 @@
 			(uuid "82530017-4292-47d5-88fd-afd01ffd0042")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "#PWR096")
 					(unit 1)
@@ -30518,13 +30611,496 @@
 			(uuid "5d788ee0-ad4f-4ffa-92ae-7497450b2392")
 		)
 		(instances
-			(project "Dream_V3_Zero3W"
+			(project "Dream_V4_Zero3W"
 				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
 					(reference "R13")
 					(unit 2)
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 321.31 132.08) (xy 321.31 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af02c325-1bf9-4791-b15f-336400ea9b4f")
+	)
+	(wire
+		(pts
+			(xy 321.31 144.78) (xy 321.31 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfc84d7f-e593-46ee-907f-8fc7f0025a04")
+	)
+	(wire
+		(pts
+			(xy 323.85 132.08) (xy 323.85 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa35feef-8f73-42d2-a007-d7d04af368d6")
+	)
+	(wire
+		(pts
+			(xy 323.85 144.78) (xy 323.85 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86d644bd-3882-4337-b286-518137b8a49b")
+	)
+	(wire
+		(pts
+			(xy 326.39 132.08) (xy 326.39 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d48bb9-4305-45d9-bff9-27ffd250f367")
+	)
+	(wire
+		(pts
+			(xy 326.39 144.78) (xy 326.39 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "330a017b-ca37-41c5-a848-518217ee87c7")
+	)
+	(wire
+		(pts
+			(xy 328.93 132.08) (xy 328.93 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a78fe878-032d-49de-9194-ccf3a91b7e93")
+	)
+	(wire
+		(pts
+			(xy 328.93 144.78) (xy 328.93 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f1ecda-51ec-412b-8648-0d2fa9274618")
+	)
+	(wire
+		(pts
+			(xy 331.47 132.08) (xy 331.47 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ac2f905-e352-4c6d-bedd-aab8ec3d3090")
+	)
+	(wire
+		(pts
+			(xy 331.47 144.78) (xy 331.47 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce064c60-0480-4fee-bc52-74e3dd85d76c")
+	)
+	(wire
+		(pts
+			(xy 334.01 132.08) (xy 334.01 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40efc24a-7c05-40b0-9ce9-ac9305148223")
+	)
+	(wire
+		(pts
+			(xy 334.01 144.78) (xy 334.01 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d2db0f2-0ab7-4300-b5c1-2b3fab92222a")
+	)
+	(wire
+		(pts
+			(xy 321.31 129.54) (xy 323.85 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6e17af4-c6f3-4b3c-aaf8-ed926615d262")
+	)
+	(wire
+		(pts
+			(xy 323.85 129.54) (xy 326.39 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76574352-821c-4328-a01d-a04186f6d847")
+	)
+	(wire
+		(pts
+			(xy 321.31 147.32) (xy 323.85 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "164eada9-bae6-42ad-be54-ec703dd0bb6f")
+	)
+	(wire
+		(pts
+			(xy 323.85 147.32) (xy 326.39 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bb9fe12-b470-4ef2-b0a5-dd310d41969a")
+	)
+	(wire
+		(pts
+			(xy 328.93 147.32) (xy 331.47 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a3fd1d-1974-4a05-beac-243c9b1a4905")
+	)
+	(wire
+		(pts
+			(xy 331.47 147.32) (xy 334.01 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98eabf7d-e1d6-4fbc-bebe-c7a23a97bcc8")
+	)
+	(junction
+		(at 323.85 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2072f6cd-3caf-4f47-b13c-a312e777f636")
+	)
+	(junction
+		(at 323.85 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b1a9de6-56ce-4cb7-9f9c-05f2deb3f196")
+	)
+	(junction
+		(at 331.47 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d143503b-26bf-45a6-b338-9c0148b46945")
+	)
+	(wire
+		(pts
+			(xy 323.85 129.54) (xy 323.85 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4419671-ea3e-49cb-b918-18f724e5cbe2")
+	)
+	(wire
+		(pts
+			(xy 323.85 147.32) (xy 323.85 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "493bf088-fb43-43e8-8c40-5655dbbc3542")
+	)
+	(wire
+		(pts
+			(xy 331.47 147.32) (xy 331.47 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3318bcc3-bce4-4e3c-902c-e0c886c7979f")
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 323.85 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa8a13d3-ad2d-4b35-8b63-47eae625dde6")
+		(property "Reference" "#PWR099"
+			(at 323.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 323.85 122.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 323.85 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 323.85 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 323.85 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d52b447a-ca5e-409d-ab96-ab509836690c")
+		)
+		(instances
+			(project "Dream_V4_Zero3W"
+				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
+					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 323.85 149.86 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "358fbd19-23d5-4932-89ce-0b2f172e2cd1")
+		(property "Reference" "#PWR0100"
+			(at 323.85 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 323.85 154.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 323.85 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 323.85 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 323.85 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa024e7f-fb8f-4c77-8254-9eb5249ca455")
+		)
+		(instances
+			(project "Dream_V4_Zero3W"
+				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 331.47 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8191b015-19f4-431f-8633-cf274e201070")
+		(property "Reference" "#PWR0101"
+			(at 331.47 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 331.47 154.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 331.47 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27ce8089-ec00-4035-b077-ce982ae68c26")
+		)
+		(instances
+			(project "Dream_V4_Zero3W"
+				(path "/2e6c5911-b70b-472e-9c41-0189ab22b77d"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "ADS_ANALOG_1"
+		(at 328.93 129.54 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c60bb571-7dce-441d-8739-eaa09e4abb63")
+	)
+	(label "ADS_ANALOG_2"
+		(at 331.47 129.54 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60b171e9-2822-48c1-aa9f-cf21200722c8")
+	)
+	(label "ADS_ANALOG_3"
+		(at 334.01 129.54 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "538b00cd-e595-4bf8-bcf8-27ebf61ef280")
 	)
 	(sheet_instances
 		(path "/"

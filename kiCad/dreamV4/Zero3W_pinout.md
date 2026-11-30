@@ -1,6 +1,6 @@
-# DREAM V3 for Orange Pi Zero 3W
+# DREAM V4 for Orange Pi Zero 3W
 
-Open `Dream_V3_Zero3W.kicad_pro` in KiCad 10. The reference is the A733 Zero3W V1.2. Directions below refer to the top-side view with the MINTS-AI title at the top. J1 numbers are physical header pins.
+Open `Dream_V4_Zero3W.kicad_pro` in KiCad 10. The reference is the A733 Zero3W V1.2. Directions below refer to the top-side view with the MINTS-AI title at the top. J1 numbers are physical header pins.
 
 | Connector | Position | Interface | J1 SDA / SCL |
 |---|---|---|---|
