@@ -26,7 +26,20 @@ All four use Würth 679305124022. Pin 1 supplies +5 V, pin 2 is SDA, pin 3 is SC
 
 The vendor Linux image documents enabling I²C0, I²C1, UART2, UART7 and SPI3 through its hardware configuration. The documented I²C2, I²C3 and UART6 mappings overlap the SPI3 pins. Reserve those pins for J7. Configure J4 separately as open-drain software I²C. Bus enumeration and sensor operation still need verification on the installed OS image.
 
-## Verification and remaining issues
+## Analog inputs (back of board, 2x2 block)
+
+All four are vertical JST B3B-PH-K-S (PH, 2.0 mm), keying groove facing the USB-C connector. Viewed from the back, top to bottom: pin 1 analog in, pin 2 power, pin 3 GND.
+
+| Connector | Supply | ADC input | Input network |
+|---|---|---|---|
+| J10 (A1) | +3V3 | U3 AIN1, address 0x48 | 10k series |
+| J15 (A2) | +3V3 | U3 AIN2, address 0x48 | 10k series |
+| J16 (A3) | +5V | U3 AIN3, address 0x48 | 10k / 15k divider, multiply reading by 5/3 |
+| J17 (A4) | +5V | U4 AIN0, address 0x4B | 10k / 15k divider, multiply reading by 5/3 |
+
+U3 AIN0 remains the TGS2611. U3 moves to 0x49 when JP2 is closed. U4 ADDR is tied to SCL (0x4B). The dividers load the 5 V sensors with 25k. Use the +/-4.096 V PGA range.
+
+## Verification and remaining issues (before the 2x2 analog block; see the .rpt files for current results)
 
 KiCad 10.0.6 reported zero unconnected pads, zero board DRC errors, 63 board warnings and 16 schematic-parity findings. The original Orange Pi design produced two unconnected items, 69 board warnings and 32 parity findings. The revised schematic ERC reported six errors and 119 warnings. The six errors also occurred in the original. Four are power-input drive declarations and two are the J7 shield pins. The reports accompany the project.
 
