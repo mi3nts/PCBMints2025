@@ -1,0 +1,218 @@
+(footprint "GCT_USB4120-03-C_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "GCT USB4120-03-C vertical 16-contact USB-C USB 2.0 receptacle, drawing rev A5")
+	(attr smd)
+	(property "Reference" "REF**"
+		(at 0 3.4 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.14)
+			)
+		)
+	)
+	(property "Value" "USB4120-03-C"
+		(at 0 -3.6 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.14)
+			)
+		)
+	)
+	(fp_rect
+		(start -4.47 -1.60)
+		(end 4.47 1.60)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_rect
+		(start -4.8 -3.05)
+		(end 4.8 3.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_line
+		(start -4.55 -1.05)
+		(end -4.55 1.05)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 4.55 -1.05)
+		(end 4.55 1.05)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_circle
+		(center -3.43 -1.70)
+		(end -3.31 -1.70)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+	)
+	(pad "" np_thru_hole circle
+		(at -3.75 0)
+		(size 0.55 0.55)
+		(drill 0.55)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at 3.75 0)
+		(size 0.72 0.55)
+		(drill oval 0.72 0.55)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KIPRJMOD}/models/USB4120-03-C.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(pad "A1" smd roundrect
+		(at -2.75 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B1" smd roundrect
+		(at 2.75 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A4" smd roundrect
+		(at -1.25 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B4" smd roundrect
+		(at 1.25 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A5" smd roundrect
+		(at -0.75 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B5" smd roundrect
+		(at 0.75 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A6" smd roundrect
+		(at -0.25 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B6" smd roundrect
+		(at 0.25 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A7" smd roundrect
+		(at 0.25 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B7" smd roundrect
+		(at -0.25 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A8" smd roundrect
+		(at 0.75 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B8" smd roundrect
+		(at -0.75 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A9" smd roundrect
+		(at 1.25 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B9" smd roundrect
+		(at -1.25 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "A12" smd roundrect
+		(at 2.75 -0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "B12" smd roundrect
+		(at -2.75 0.865)
+		(size 0.30 0.87)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+	)
+	(pad "SH" thru_hole oval
+		(at -2.4 -2.15)
+		(size 1.35 1.1)
+		(drill oval 0.85 0.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at -2.4 2.15)
+		(size 1.35 1.1)
+		(drill oval 0.85 0.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 2.4 -2.15)
+		(size 1.35 1.1)
+		(drill oval 0.85 0.6)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "SH" thru_hole oval
+		(at 2.4 2.15)
+		(size 1.35 1.1)
+		(drill oval 0.85 0.6)
+		(layers "*.Cu" "*.Mask")
+	)
+)
